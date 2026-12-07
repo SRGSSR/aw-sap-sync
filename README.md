@@ -1,3 +1,9 @@
+![](aw-sap-sync-clipped-1.5.mp4)
+
+<video width="320" height="240" controls>
+  <source src="aw-sap-sync-clipped-1.5.mp4" type="video/mp4">
+</video>
+
 # Requirements
 
 - A `./time_ranges.json` file. `query-aw.py` connects to the ActivityWatch server to extract working hours and write this file. You can also provide such a JSON file without using `query-aw.py`. See `time_ranges.example.json`.
