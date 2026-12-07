@@ -1,0 +1,8 @@
+dist
+time_ranges.json
+.venv
+.claude
+*.zip
+__pycache__
+.DS_Store
+build
