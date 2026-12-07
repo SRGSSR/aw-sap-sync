@@ -169,14 +169,12 @@ def main():
         parser.error("--from must not be after --to")
     
     timeperiods = workday_periods(args.start, args.end)
-    print(f"Querying {args.hostname} from {args.start} to {args.end} (regex: {args.regex})...")
     res = query_events(args.regex, timeperiods, args.hostname)
 
     ranges = [r for period in res for r in events_to_ranges(period["events"], args.max_break)]
     days = group_by_day(ranges, timedelta(seconds=args.min_range))
     days = {d: rs for d, rs in days.items() if args.start <= d <= args.end}
 
-    print(f"max_break={args.max_break:g}s, min_range={args.min_range:g}s\n")
     print_days(days)
 
     out = {
