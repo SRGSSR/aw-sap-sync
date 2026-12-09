@@ -1,7 +1,7 @@
 
 [project]
 name = "aw-sap-sync"
-version = "0.0.1"
+version = "0.1.0"
 description = "Import ActivityWatch timespans to SAP"
 authors = [
     { name = "Ueli Kunz", email = "kunz@ideadapt.net" },
