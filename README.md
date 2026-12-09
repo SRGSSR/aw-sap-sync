@@ -36,4 +36,4 @@ uv run fill-sap.py
 
 # Run as native executable
 
-Pre-built executables for MacOS are available in `dist/query-aw` and `dist/fill-sap`.
+Pre-built executables for MacOS are available in `dist/query-aw-macos` and `dist/fill-sap-macos`.
