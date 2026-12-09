@@ -3,7 +3,7 @@
 # Requirements
 
 - A `./time_ranges.json` file. `query-aw.py` connects to the ActivityWatch server to extract working hours and write this file. You can also provide such a JSON file without using `query-aw.py`. See `time_ranges.example.json`.
-- Chrome browser
+- A browser Playwright (e.g. Chrome based) can interact with on port 9222
 
 # Procedure
 
